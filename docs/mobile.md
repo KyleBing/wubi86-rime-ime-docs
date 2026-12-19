@@ -83,5 +83,5 @@ Android 与 iOS 类似。
 
 ## 五、github
 
-- iOS [https://github.com/magenta-maple/wubi86-rime-ime-ios](https://github.com/magenta-maple/wubi86-rime-ime-ios)
+- iOS [https://github.com/KyleBing/wubi86-rime-ime-ios](https://github.com/KyleBing/wubi86-rime-ime-ios)
 - Android [https://github.com/KyleBing/wubi86-rime-ime-android](https://github.com/KyleBing/wubi86-rime-ime-android)

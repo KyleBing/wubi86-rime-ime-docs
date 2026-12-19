@@ -44,9 +44,9 @@ const platforms: Platform[] = [
     href: 'https://testflight.apple.com/join/ypJ1C4f9',
     cta: 'TestFlight 加入测试',
     external: true,
-    doc: 'https://github.com/magenta-maple/wubi86-rime-ime-ios',
+    doc: 'https://github.com/KyleBing/wubi86-rime-ime-ios',
     docLabel: 'GitHub',
-    releases: 'https://github.com/magenta-maple/wubi86-rime-ime-ios/releases',
+    releases: 'https://github.com/KyleBing/wubi86-rime-ime-ios/releases',
     releasesLabel: '版本记录'
   },
   {

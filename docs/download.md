@@ -9,9 +9,9 @@ App Store 正式版尚未上架；iOS 请用上方 TestFlight 入口。
   logo="https://user-images.githubusercontent.com/12215982/139462759-e6d8ebc6-180d-4d18-8c3c-68234f0ff1c0.png"
 />
 
-编辑 Rime 五笔词库的桌面工具，主要配合 [rime-wubi86-jidian](https://github.com/KyleBing/rime-wubi86-jidian)；支持 macOS、Windows、Ubuntu。安装包在 Releases 按系统选择。
+编辑 Rime 五笔词库的桌面工具（v2.0.0，基于 Tauri 2 重写，兼容旧版配置），主要配合 [rime-wubi86-jidian](https://github.com/KyleBing/rime-wubi86-jidian)；支持 macOS、Windows、Linux。安装包在 Releases 按系统选择。
 
-[下载五笔码表助手](https://github.com/KyleBing/wubi-dict-editor/releases/latest) · [版本记录](https://github.com/KyleBing/wubi-dict-editor/releases) · [源码](https://github.com/KyleBing/wubi-dict-editor)
+[下载五笔码表助手 v2.0.0](https://github.com/KyleBing/wubi-dict-editor-tauri/releases/latest) · [版本记录](https://github.com/KyleBing/wubi-dict-editor-tauri/releases) · [源码](https://github.com/KyleBing/wubi-dict-editor-tauri)
 
 <DictEditorShots />
 
@@ -27,7 +27,7 @@ App Store 正式版尚未上架；iOS 请用上方 TestFlight 入口。
 
 - macOS 源码  [https://github.com/KyleBing/wubi86-rime-ime-macos](https://github.com/KyleBing/wubi86-rime-ime-macos)
 - Windows 源码 [https://github.com/KyleBing/wubi86-rime-ime-windows](https://github.com/KyleBing/wubi86-rime-ime-windows)
-- iOS 源码 [https://github.com/magenta-maple/wubi86-rime-ime-ios](https://github.com/magenta-maple/wubi86-rime-ime-ios)
+- iOS 源码 [https://github.com/KyleBing/wubi86-rime-ime-ios](https://github.com/KyleBing/wubi86-rime-ime-ios)
 - Android 源码 [https://github.com/KyleBing/wubi86-rime-ime-android](https://github.com/KyleBing/wubi86-rime-ime-android)
 
 <!-- -->
