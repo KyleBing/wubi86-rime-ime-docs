@@ -47,7 +47,7 @@ Windows 内容与 macOS 几乎一模一样。
 ![用户词](http://diary-container.kylebing.cn/Fj3gudOMcAmcmbrO0YxzDIPyo3Va)
 
 ### 3.4 词库目录
-可以自己指定词库目录，可以直接使用 Rime 输入法的词库目录
+可以自己指定词库目录，可以直接使用 Rime 输入法的词库目录。若用 iCloud 同步，把这里指到 iCloud 云盘里与 iOS 相同的那份词库目录，见 [用 iCloud 同步](/guide/lexicon#四、用-icloud-同步)。
 ![词库目录](http://diary-container.kylebing.cn/FoGw3_cJL1rxNXq4-B42N7vdPaov)
 
 ### 3.5 账户
