@@ -224,10 +224,6 @@ html.dark .VPContent.is-home::before {
   gap: 0.28em;
 }
 
-.home-landing__platform--tail {
-  gap: 0.28em 0.58em;
-}
-
 .home-landing__platform svg {
   display: block;
   width: 0.92em;
@@ -251,12 +247,7 @@ html.dark .VPContent.is-home::before {
   color: var(--vp-c-text-1);
 }
 
-.home-landing__platform--linux svg {
-  color: #1d1d1f;
-}
-
-html.dark .home-landing__platform--macos svg,
-html.dark .home-landing__platform--linux svg {
+html.dark .home-landing__platform--macos svg {
   color: #f5f5f7;
 }
 
