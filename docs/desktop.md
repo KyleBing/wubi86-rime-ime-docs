@@ -35,6 +35,7 @@ Windows 内容与 macOS 几乎一模一样。
 - <kbd>回车</kbd>清码
 - 候选翻页按键
 - 二三候选快捷键
+- 单独按 Shift 切换中英（默认开启）
 - 首次输入的时候，是否显示输入的状态提示：`中文`、`英文`、`大写`
 
 ![输入习惯](http://diary-container.kylebing.cn/Fq8pgjAgg1aN1op_MoMg5McsU8TT)
