@@ -63,7 +63,7 @@ Windows 内容与 macOS 几乎一模一样。
 
 
 
-![自造词](http://diary-container.kylebing.cn/FuQra1eOfbArEEDBeDMux0QBBbGT)
+![自造词](http://diary-container.kylebing.cn/FoHO22736qWbu9_ek02O3ObcnruI)
 ![候选排序](http://diary-container.kylebing.cn/Fp9lgGa24ZrEs2-gNYEGJZJxWN3t)
 
 
