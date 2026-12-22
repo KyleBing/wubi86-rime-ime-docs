@@ -387,6 +387,27 @@ html.dark .home-landing__platform--linux svg {
   margin-bottom: 0;
 }
 
+/* iPad 竖屏：比手机截图稍宽，仍保持左图右文 */
+.vp-doc .doc-img-text--pad .doc-img-text__media > img,
+.vp-doc .doc-img-text--pad .doc-img-row img {
+  width: 380px;
+}
+
+/* iPad 横屏整机截图：铺满内容宽，说明放在图下 */
+.vp-doc .doc-img-text--wide,
+.vp-doc .doc-img-text--wide.doc-img-text {
+  flex-direction: column;
+  gap: 12px;
+}
+
+.vp-doc .doc-img-text--wide .doc-img-text__media,
+.vp-doc .doc-img-text--wide .doc-img-text__media > img,
+.vp-doc .doc-img-text--wide .doc-img-row img {
+  width: 100%;
+  max-width: 100%;
+  flex-basis: auto;
+}
+
 @media (min-width: 768px) {
   .vp-doc .doc-img-text {
     flex-direction: row;
@@ -396,6 +417,20 @@ html.dark .home-landing__platform--linux svg {
 
   .vp-doc .doc-img-text__media {
     flex: 0 0 300px;
+  }
+
+  .vp-doc .doc-img-text--pad .doc-img-text__media {
+    flex: 0 0 380px;
+  }
+
+  .vp-doc .doc-img-text--wide,
+  .vp-doc .doc-img-text--wide.doc-img-text {
+    flex-direction: column;
+  }
+
+  .vp-doc .doc-img-text--wide .doc-img-text__media {
+    flex: 0 0 auto;
+    width: 100%;
   }
 }
 
